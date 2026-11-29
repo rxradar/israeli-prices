@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T15:59:18+00:00",
+  "checked_at": "2026-11-29T16:02:36+00:00",
   "covered": 31,
   "total": 32,
   "reachable": 28,
@@ -7,8 +7,8 @@
     {
       "slug": "shufersal",
       "stores": 418,
-      "prices": 6504,
-      "promos": 18,
+      "prices": 6498,
+      "promos": 23,
       "status": "ok"
     },
     {
@@ -23,14 +23,14 @@
       "slug": "wolt",
       "stores": 37,
       "prices": 0,
-      "promos": 0,
+      "promos": 701,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 11113,
-      "promos": 1693,
+      "prices": 11097,
+      "promos": 1682,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
@@ -45,8 +45,8 @@
     {
       "slug": "rami-levy",
       "stores": 99,
-      "prices": 13098,
-      "promos": 2656,
+      "prices": 14055,
+      "promos": 2747,
       "status": "ok"
     },
     {
@@ -59,29 +59,29 @@
     {
       "slug": "yochananof",
       "stores": 51,
-      "prices": 11852,
-      "promos": 1436,
+      "prices": 11829,
+      "promos": 1488,
       "status": "ok"
     },
     {
       "slug": "osher-ad",
       "stores": 24,
-      "prices": 5996,
-      "promos": 885,
+      "prices": 5992,
+      "promos": 884,
       "status": "ok"
     },
     {
       "slug": "dor-alon",
       "stores": 157,
-      "prices": 1189,
-      "promos": 334,
+      "prices": 1969,
+      "promos": 335,
       "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 6470,
-      "promos": 1524,
+      "prices": 16035,
+      "promos": 2595,
       "status": "ok"
     },
     {
@@ -95,91 +95,91 @@
     {
       "slug": "politzer",
       "stores": 8,
-      "prices": 13921,
-      "promos": 1228,
+      "prices": 10671,
+      "promos": 1229,
       "status": "ok"
     },
     {
       "slug": "stop-market",
       "stores": 11,
-      "prices": 17579,
-      "promos": 3888,
+      "prices": 14463,
+      "promos": 3859,
       "status": "ok"
     },
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 9226,
-      "promos": 1768,
+      "prices": 5677,
+      "promos": 915,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": 12276,
-      "promos": 2090,
+      "prices": 12274,
+      "promos": 2084,
       "status": "ok"
     },
     {
       "slug": "super-yuda",
       "stores": 26,
-      "prices": 4895,
-      "promos": 427,
+      "prices": 6480,
+      "promos": 329,
       "status": "ok"
     },
     {
       "slug": "yellow",
       "stores": 242,
-      "prices": 1140,
-      "promos": 712,
+      "prices": 817,
+      "promos": 743,
       "status": "ok"
     },
     {
       "slug": "good-pharm",
       "stores": 85,
-      "prices": 3369,
-      "promos": 356,
+      "prices": 3324,
+      "promos": 351,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4971,
-      "promos": 356,
+      "prices": 4883,
+      "promos": 1017,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2309,
+      "prices": 2306,
       "promos": 269,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 3118,
-      "promos": 447,
+      "prices": 2921,
+      "promos": 435,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5627,
-      "promos": 276,
+      "prices": 5606,
+      "promos": 275,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 4010,
-      "promos": 625,
+      "prices": 3898,
+      "promos": 542,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 2024,
+      "prices": 1687,
       "promos": 0,
       "status": "ok"
     },
@@ -200,31 +200,31 @@
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 4112,
+      "prices": 4142,
       "promos": 0,
       "status": "ok"
     },
     {
       "slug": "victory",
       "stores": 70,
-      "prices": 8402,
-      "promos": 3693,
+      "prices": 8202,
+      "promos": 2127,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "mahsanei-hashuk",
       "stores": 72,
-      "prices": 12484,
-      "promos": 5143,
+      "prices": 12478,
+      "promos": 4897,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "het-cohen",
       "stores": 5,
-      "prices": 8978,
-      "promos": 2960,
+      "prices": 8964,
+      "promos": 3029,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
