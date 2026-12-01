@@ -23,6 +23,14 @@ government feed. Its "stores" are virtual venues, and some publish
 legitimately empty price files. Carrefour's portal lists the current
 day only.
 
+Carrefour's converted stores (ids 400-473 in the stores file, e.g.
+Carrefour City and Market branches) keep a legacy `StoreId` inside their
+`PriceFull` / `Price` files: `PriceFull7290055700007-001-400-….gz`
+contains `StoreId` 103. Their promotion files use the current id. To
+match prices to the stores file, take the store id from the file name
+(`FileRef.store_id`), not `PriceFile.store_id`. Checked on 2026-12-01:
+the file-name id matches the stores file for all 31 chains.
+
 The Be Pharm drugstore chain publishes inside the Shufersal feed as
 sub-chain 5 — filter the stores file on `sub_chain_id == "5"`, then
 fetch those stores' price files.
