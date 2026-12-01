@@ -171,6 +171,32 @@ class PromoFile(BaseModel):
     bikoret_no: int | None = None
     promotions: list[Promotion] = []
 
+    def by_item_code(self) -> dict[str, list[tuple[Promotion, PromotionItem]]]:
+        """Index promotions by ``item_code``, to join them onto a price file.
+
+        Returns ``{item_code: [(promotion, promotion_item), ...]}`` — every
+        promotion an item takes part in, each with the item's own row, since
+        that row usually carries the reward (``discounted_price``,
+        ``discount_rate``, ``min_qty``)::
+
+            prices = ilp.get_prices("shufersal", store_id="001")
+            promos = ilp.get_promos("shufersal", store_id="001").by_item_code()
+            for item in prices.items:
+                for promo, row in promos.get(item.item_code, []):
+                    print(item.name, item.price, row.discounted_price, promo.description)
+
+        The key is the raw ``item_code``: a chain's price and promotion files
+        share one code system, so internal and weighted codes match too
+        (their ``gtin`` is ``None``). An item in several promotions gets
+        several entries, in file order. A promotion may list items that the
+        store's price file doesn't carry.
+        """
+        index: dict[str, list[tuple[Promotion, PromotionItem]]] = {}
+        for promo in self.promotions:
+            for item in promo.items:
+                index.setdefault(item.item_code, []).append((promo, item))
+        return index
+
     def to_df(self):
         """One row per (promotion, item) as a pandas DataFrame."""
         import pandas as pd

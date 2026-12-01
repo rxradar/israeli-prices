@@ -87,6 +87,27 @@ Each row also exposes `item.gtin` (canonical GTIN-14, or `None`) and
 per-chain internal codes with no shared key, so they can't be joined this
 way; `gtin` is `None` for them by design.
 
+## Prices with promotions
+
+A store's promotions come in a separate file from its prices.
+`by_item_code()` indexes a promotions file so each price row can look up
+the promotions it takes part in, together with the promotion's row for
+that item, which carries the reward (`discounted_price`, `discount_rate`,
+`min_qty`):
+
+```python
+prices = ilp.get_prices("victory", store_id="001")
+promos = ilp.get_promos("victory", store_id="001").by_item_code()
+
+for item in prices.items:
+    for promo, row in promos.get(item.item_code, []):
+        print(item.name, item.price, "->", row.discounted_price, promo.club_id)
+```
+
+The key is the raw `item_code`, so weighted and internal codes join too
+(their `gtin` is `None`). An item can sit in several promotions, e.g. one
+for all customers and a cheaper one for club members (`club_id`).
+
 ## Lower-level API
 
 ```python
