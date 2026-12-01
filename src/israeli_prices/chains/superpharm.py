@@ -13,6 +13,7 @@ import html
 import re
 from collections.abc import Iterator
 
+from ..exceptions import PortalError
 from ..models import ChainInfo, FileRef, FileType
 from .base import ChainAdapter, parse_filename, same_store
 
@@ -28,6 +29,7 @@ _CATEGORIES = {
 
 _DOWNLOAD_LINK_RE = re.compile(r'href="(/Download/[^"]+)"')
 _TOTAL_ROWS_RE = re.compile(r'data-total-rows="(\d+)"')
+_TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.IGNORECASE | re.DOTALL)
 _ROWS_PER_PAGE = 20
 
 INFO = ChainInfo(
@@ -59,7 +61,18 @@ class SuperPharmAdapter(ChainAdapter):
             resp = self.client.get(BASE_URL, params={**params, "page": page})
             if total_pages is None:
                 m = _TOTAL_ROWS_RE.search(resp.text)
-                total = int(m.group(1)) if m else 0
+                if m is None:
+                    # Even an empty listing renders the grid (total-rows="0"),
+                    # so no marker means another page was served (e.g. a WAF
+                    # block with a 2xx status) -- not "no files".
+                    title = _TITLE_RE.search(resp.text)
+                    raise PortalError(
+                        f"GET {BASE_URL} -> HTTP {resp.status_code}: not a file listing "
+                        f"({len(resp.content)} bytes"
+                        + (f", title {title.group(1).strip()[:80]!r}" if title else "")
+                        + ")"
+                    )
+                total = int(m.group(1))
                 total_pages = max(1, -(-total // _ROWS_PER_PAGE))
             links = _DOWNLOAD_LINK_RE.findall(resp.text)
             if not links:

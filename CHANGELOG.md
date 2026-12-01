@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1 — 2026-12-01
+
+- Super-Pharm: a response that isn't the file listing (e.g. a block page
+  served with a 2xx status) now raises `PortalError` with the HTTP status,
+  size and page title, instead of reading as "no files". A genuinely
+  empty listing still raises `FileNotFound`.
+
 ## 0.3.0 — 2026-12-01
 
 - `PromoFile.by_item_code()` indexes a promotions file by `item_code`, so
