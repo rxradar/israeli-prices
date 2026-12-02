@@ -1,36 +1,36 @@
 {
-  "checked_at": "2026-11-30T19:59:52+00:00",
+  "checked_at": "2026-12-02T04:05:00+00:00",
   "covered": 31,
   "total": 32,
-  "reachable": 28,
+  "reachable": 26,
   "chains": [
     {
       "slug": "shufersal",
       "stores": 418,
-      "prices": 6506,
-      "promos": 13,
+      "prices": 6511,
+      "promos": 14,
       "status": "ok"
     },
     {
       "slug": "super-pharm",
-      "stores": null,
-      "prices": null,
-      "promos": null,
-      "status": "down",
-      "note": "stores: FileNotFound: super-pharm: no Stores file | prices: FileNotFound: super-pharm: no PriceFull file | promos: FileNotFound: super-pharm: no PromoFull file"
+      "stores": 307,
+      "prices": 8320,
+      "promos": 791,
+      "status": "geo-blocked",
+      "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "wolt",
       "stores": 37,
-      "prices": 0,
-      "promos": 675,
+      "prices": 5253,
+      "promos": 0,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 11095,
-      "promos": 1699,
+      "prices": 6672,
+      "promos": 1656,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
@@ -45,43 +45,44 @@
     {
       "slug": "rami-levy",
       "stores": 99,
-      "prices": 5311,
-      "promos": 1103,
+      "prices": 14019,
+      "promos": 2746,
       "status": "ok"
     },
     {
       "slug": "tiv-taam",
       "stores": 54,
       "prices": 69,
-      "promos": 27,
+      "promos": 26,
       "status": "ok"
     },
     {
       "slug": "yochananof",
       "stores": 51,
-      "prices": 11840,
-      "promos": 1488,
+      "prices": 11845,
+      "promos": 1591,
       "status": "ok"
     },
     {
       "slug": "osher-ad",
       "stores": 24,
-      "prices": 5901,
-      "promos": 941,
-      "status": "ok"
+      "prices": null,
+      "promos": null,
+      "status": "degraded",
+      "note": "prices: FileNotFound: osher-ad: no PriceFull file | promos: FileNotFound: osher-ad: no PromoFull file"
     },
     {
       "slug": "dor-alon",
       "stores": 157,
-      "prices": 1630,
-      "promos": 337,
+      "prices": 1099,
+      "promos": 335,
       "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 12689,
-      "promos": 2395,
+      "prices": 1524,
+      "promos": 2786,
       "status": "ok"
     },
     {
@@ -95,91 +96,91 @@
     {
       "slug": "politzer",
       "stores": 8,
-      "prices": 13817,
-      "promos": 1227,
+      "prices": 14572,
+      "promos": 1213,
       "status": "ok"
     },
     {
       "slug": "stop-market",
       "stores": 11,
-      "prices": 17609,
-      "promos": 2384,
+      "prices": 17622,
+      "promos": 2870,
       "status": "ok"
     },
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 8302,
-      "promos": 797,
+      "prices": 9226,
+      "promos": 1451,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": 12278,
-      "promos": 2092,
+      "prices": 12263,
+      "promos": 2023,
       "status": "ok"
     },
     {
       "slug": "super-yuda",
       "stores": 26,
-      "prices": 6478,
-      "promos": 409,
+      "prices": 6470,
+      "promos": 413,
       "status": "ok"
     },
     {
       "slug": "yellow",
       "stores": 242,
-      "prices": 1652,
-      "promos": 766,
+      "prices": 827,
+      "promos": 737,
       "status": "ok"
     },
     {
       "slug": "good-pharm",
       "stores": 85,
-      "prices": 3316,
-      "promos": 352,
+      "prices": 3314,
+      "promos": 242,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4909,
-      "promos": 741,
+      "prices": 4892,
+      "promos": 689,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2306,
-      "promos": 267,
+      "prices": 2315,
+      "promos": 219,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 2947,
-      "promos": 444,
+      "prices": 3039,
+      "promos": 387,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5602,
-      "promos": 280,
+      "prices": 5630,
+      "promos": 237,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 3874,
-      "promos": 538,
+      "prices": 3808,
+      "promos": 572,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 1855,
+      "prices": 1652,
       "promos": 0,
       "status": "ok"
     },
@@ -193,40 +194,40 @@
     {
       "slug": "zol-vebegadol",
       "stores": 35,
-      "prices": 4310,
-      "promos": 513,
+      "prices": 4299,
+      "promos": 515,
       "status": "ok"
     },
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 4132,
+      "prices": 4100,
       "promos": 0,
       "status": "ok"
     },
     {
       "slug": "victory",
       "stores": 70,
-      "prices": 8206,
-      "promos": 3312,
+      "prices": 9784,
+      "promos": 3778,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "mahsanei-hashuk",
-      "stores": 72,
-      "prices": 12486,
-      "promos": 4641,
-      "status": "geo-blocked",
-      "note": "reachable from Israeli IPs only (verified via proxy)"
+      "stores": null,
+      "prices": 12497,
+      "promos": 4780,
+      "status": "degraded",
+      "note": "stores: FileNotFound: mahsanei-hashuk: no Stores file"
     },
     {
       "slug": "het-cohen",
-      "stores": 5,
-      "prices": 7246,
-      "promos": 3062,
-      "status": "geo-blocked",
-      "note": "reachable from Israeli IPs only (verified via proxy)"
+      "stores": null,
+      "prices": 8988,
+      "promos": 2615,
+      "status": "degraded",
+      "note": "stores: FileNotFound: het-cohen: no Stores file"
     },
     {
       "slug": "nativ-hahesed",
