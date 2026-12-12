@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-10T23:47:40+00:00",
+  "checked_at": "2026-12-12T00:14:41+00:00",
   "covered": 31,
   "total": 32,
   "reachable": 24,
   "chains": [
     {
       "slug": "shufersal",
-      "stores": 418,
-      "prices": 6459,
+      "stores": 417,
+      "prices": 6460,
       "promos": 21,
       "status": "ok"
     },
@@ -22,15 +22,15 @@
     {
       "slug": "wolt",
       "stores": 37,
-      "prices": 6152,
+      "prices": 0,
       "promos": 0,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 10989,
-      "promos": 1721,
+      "prices": 11012,
+      "promos": 415,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
@@ -45,22 +45,22 @@
     {
       "slug": "rami-levy",
       "stores": 99,
-      "prices": 5245,
-      "promos": 959,
+      "prices": 5258,
+      "promos": 962,
       "status": "ok"
     },
     {
       "slug": "tiv-taam",
       "stores": 54,
-      "prices": 69,
-      "promos": 27,
+      "prices": 54,
+      "promos": 23,
       "status": "ok"
     },
     {
       "slug": "yochananof",
       "stores": 51,
-      "prices": 11767,
-      "promos": 1555,
+      "prices": 11766,
+      "promos": 1552,
       "status": "ok"
     },
     {
@@ -74,15 +74,15 @@
     {
       "slug": "dor-alon",
       "stores": 157,
-      "prices": 1823,
-      "promos": 331,
+      "prices": 1455,
+      "promos": 335,
       "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 16430,
-      "promos": 2876,
+      "prices": 9718,
+      "promos": 2879,
       "status": "ok"
     },
     {
@@ -96,91 +96,91 @@
     {
       "slug": "politzer",
       "stores": 8,
-      "prices": 14492,
-      "promos": 1319,
+      "prices": 12240,
+      "promos": 1321,
       "status": "ok"
     },
     {
       "slug": "stop-market",
       "stores": 11,
-      "prices": 10701,
-      "promos": 2849,
+      "prices": 17654,
+      "promos": 2823,
       "status": "ok"
     },
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 7096,
-      "promos": 1572,
+      "prices": 7117,
+      "promos": 1570,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": 12227,
-      "promos": 2087,
+      "prices": 12236,
+      "promos": 2088,
       "status": "ok"
     },
     {
       "slug": "super-yuda",
       "stores": 26,
-      "prices": 6422,
+      "prices": 4832,
       "promos": 421,
       "status": "ok"
     },
     {
       "slug": "yellow",
       "stores": 242,
-      "prices": 1215,
+      "prices": 1666,
       "promos": 745,
       "status": "ok"
     },
     {
       "slug": "good-pharm",
       "stores": 85,
-      "prices": 3231,
-      "promos": 314,
+      "prices": 3240,
+      "promos": 316,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4888,
-      "promos": 726,
+      "prices": 4921,
+      "promos": 731,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2345,
-      "promos": 233,
+      "prices": 2356,
+      "promos": 244,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 2965,
-      "promos": 414,
+      "prices": 3018,
+      "promos": 413,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5641,
-      "promos": 260,
+      "prices": 5642,
+      "promos": 262,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 3728,
-      "promos": 597,
+      "prices": 3987,
+      "promos": 623,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 1355,
+      "prices": 1412,
       "promos": 0,
       "status": "ok"
     },
@@ -194,15 +194,15 @@
     {
       "slug": "zol-vebegadol",
       "stores": 35,
-      "prices": 4290,
-      "promos": 515,
+      "prices": 4295,
+      "promos": 513,
       "status": "ok"
     },
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 2986,
-      "promos": 299,
+      "prices": 4069,
+      "promos": 0,
       "status": "ok"
     },
     {
