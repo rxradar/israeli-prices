@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-12T22:56:48+00:00",
+  "checked_at": "2026-12-13T22:40:05+00:00",
   "covered": 31,
   "total": 32,
-  "reachable": 24,
+  "reachable": 25,
   "chains": [
     {
       "slug": "shufersal",
-      "stores": 417,
+      "stores": 416,
       "prices": 6468,
       "promos": 21,
       "status": "ok"
@@ -22,15 +22,15 @@
     {
       "slug": "wolt",
       "stores": 37,
-      "prices": 6126,
+      "prices": 6042,
       "promos": 0,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 11017,
-      "promos": 532,
+      "prices": 11008,
+      "promos": 1709,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
@@ -45,8 +45,8 @@
     {
       "slug": "rami-levy",
       "stores": 99,
-      "prices": 5257,
-      "promos": 949,
+      "prices": 5264,
+      "promos": 2545,
       "status": "ok"
     },
     {
@@ -66,23 +66,22 @@
     {
       "slug": "osher-ad",
       "stores": 24,
-      "prices": null,
-      "promos": null,
-      "status": "degraded",
-      "note": "prices: FileNotFound: osher-ad: no PriceFull file | promos: FileNotFound: osher-ad: no PromoFull file"
+      "prices": 5829,
+      "promos": 766,
+      "status": "ok"
     },
     {
       "slug": "dor-alon",
       "stores": 157,
-      "prices": 1449,
+      "prices": 2093,
       "promos": 330,
       "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 19547,
-      "promos": 2860,
+      "prices": 9723,
+      "promos": 2859,
       "status": "ok"
     },
     {
@@ -96,91 +95,91 @@
     {
       "slug": "politzer",
       "stores": 8,
-      "prices": 12240,
-      "promos": 1256,
+      "prices": 15041,
+      "promos": 1252,
       "status": "ok"
     },
     {
       "slug": "stop-market",
       "stores": 11,
-      "prices": 14460,
-      "promos": 2766,
+      "prices": 16019,
+      "promos": 2746,
       "status": "ok"
     },
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 5663,
-      "promos": 826,
+      "prices": 7115,
+      "promos": 1566,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": 12230,
-      "promos": 2078,
+      "prices": 12225,
+      "promos": 2072,
       "status": "ok"
     },
     {
       "slug": "super-yuda",
       "stores": 26,
-      "prices": 5528,
+      "prices": 5623,
       "promos": 421,
       "status": "ok"
     },
     {
       "slug": "yellow",
       "stores": 242,
-      "prices": 2668,
-      "promos": 786,
+      "prices": 1805,
+      "promos": 773,
       "status": "ok"
     },
     {
       "slug": "good-pharm",
       "stores": 85,
-      "prices": 3263,
-      "promos": 320,
+      "prices": 3231,
+      "promos": 317,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4980,
-      "promos": 693,
+      "prices": 4911,
+      "promos": 670,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2377,
-      "promos": 244,
+      "prices": 2366,
+      "promos": 240,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 3206,
-      "promos": 416,
+      "prices": 3021,
+      "promos": 364,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5701,
-      "promos": 252,
+      "prices": 5669,
+      "promos": 233,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 4125,
-      "promos": 629,
+      "prices": 4003,
+      "promos": 578,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 1489,
+      "prices": 1274,
       "promos": 0,
       "status": "ok"
     },
@@ -195,14 +194,14 @@
       "slug": "zol-vebegadol",
       "stores": 35,
       "prices": 4303,
-      "promos": 507,
+      "promos": 476,
       "status": "ok"
     },
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 2947,
-      "promos": 302,
+      "prices": 4104,
+      "promos": 0,
       "status": "ok"
     },
     {
@@ -219,7 +218,7 @@
       "prices": null,
       "promos": null,
       "status": "down",
-      "note": "stores: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: The read operation timed out | prices: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: The read operation timed out | promos: PortalError: GET https://laibcatalog.c"
+      "note": "stores: FileNotFound: mahsanei-hashuk: no Stores file | prices: FileNotFound: mahsanei-hashuk: no PriceFull file | promos: FileNotFound: mahsanei-hashuk: no PromoFull file"
     },
     {
       "slug": "het-cohen",
