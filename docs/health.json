@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-19T12:58:43+00:00",
+  "checked_at": "2026-12-21T16:41:41+00:00",
   "covered": 31,
   "total": 32,
-  "reachable": 21,
+  "reachable": 22,
   "chains": [
     {
       "slug": "shufersal",
       "stores": 417,
-      "prices": 6475,
-      "promos": 14,
+      "prices": 6465,
+      "promos": 15,
       "status": "ok"
     },
     {
@@ -23,14 +23,14 @@
       "slug": "wolt",
       "stores": 37,
       "prices": 0,
-      "promos": 0,
+      "promos": 529,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 10983,
-      "promos": 1866,
+      "prices": 10979,
+      "promos": 1895,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
@@ -44,149 +44,148 @@
     },
     {
       "slug": "rami-levy",
-      "stores": 99,
-      "prices": 5292,
-      "promos": 948,
-      "status": "ok"
+      "stores": null,
+      "prices": 5305,
+      "promos": 950,
+      "status": "degraded",
+      "note": "stores: FileNotFound: rami-levy: no Stores file"
     },
     {
       "slug": "tiv-taam",
       "stores": 54,
-      "prices": null,
-      "promos": null,
-      "status": "degraded",
-      "note": "prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8 | promos: ParseError: not valid XML: syntax error: line 1, column 0"
-    },
-    {
-      "slug": "yochananof",
-      "stores": null,
-      "prices": null,
-      "promos": null,
-      "status": "down",
-      "note": "stores: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8 | prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 9 | promos: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8"
-    },
-    {
-      "slug": "osher-ad",
-      "stores": 24,
-      "prices": 5807,
-      "promos": 806,
+      "prices": 54,
+      "promos": 23,
       "status": "ok"
     },
     {
-      "slug": "dor-alon",
+      "slug": "yochananof",
+      "stores": 52,
+      "prices": 11750,
+      "promos": 1487,
+      "status": "ok"
+    },
+    {
+      "slug": "osher-ad",
       "stores": null,
-      "prices": null,
-      "promos": null,
-      "status": "down",
-      "note": "stores: ParseError: not valid XML: not well-formed (invalid token): line 1, column 9 | prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8 | promos: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8"
+      "prices": 5824,
+      "promos": 812,
+      "status": "degraded",
+      "note": "stores: FileNotFound: osher-ad: no Stores file"
+    },
+    {
+      "slug": "dor-alon",
+      "stores": 157,
+      "prices": 3794,
+      "promos": 688,
+      "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 4310,
-      "promos": 1892,
+      "prices": 4307,
+      "promos": 1891,
       "status": "ok"
     },
     {
       "slug": "super-cofix",
-      "stores": 34,
+      "stores": null,
       "prices": null,
       "promos": null,
-      "status": "degraded",
-      "note": "prices: FileNotFound: super-cofix: no PriceFull file | promos: FileNotFound: super-cofix: no PromoFull file"
+      "status": "down",
+      "note": "stores: PortalError: cerberus: login rejected for user 'SuperCofixApp' | prices: PortalError: cerberus: login rejected for user 'SuperCofixApp' | promos: PortalError: cerberus: login rejected for user 'SuperCofixApp'"
     },
     {
       "slug": "politzer",
-      "stores": 8,
+      "stores": null,
       "prices": null,
       "promos": null,
-      "status": "degraded",
-      "note": "prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 10 | promos: ParseError: not valid XML: not well-formed (invalid token): line 1, column 9"
+      "status": "down",
+      "note": "stores: FileNotFound: politzer: no Stores file | prices: FileNotFound: politzer: no PriceFull file | promos: FileNotFound: politzer: no PromoFull file"
     },
     {
       "slug": "stop-market",
-      "stores": 11,
+      "stores": null,
       "prices": null,
       "promos": null,
-      "status": "degraded",
-      "note": "prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 10 | promos: ParseError: not valid XML: syntax error: line 1, column 0"
+      "status": "down",
+      "note": "stores: PortalError: cerberus: login rejected for user 'Stop_Market' | prices: PortalError: cerberus: login rejected for user 'Stop_Market' | promos: PortalError: cerberus: login rejected for user 'Stop_Market'"
     },
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 8298,
-      "promos": 857,
+      "prices": 13754,
+      "promos": 1068,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": null,
-      "promos": null,
-      "status": "degraded",
-      "note": "prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8 | promos: ParseError: not valid XML: syntax error: line 1, column 0"
-    },
-    {
-      "slug": "super-yuda",
-      "stores": 26,
-      "prices": 31523,
-      "promos": 0,
+      "prices": 17355,
+      "promos": 2063,
       "status": "ok"
     },
     {
-      "slug": "yellow",
-      "stores": 242,
+      "slug": "super-yuda",
+      "stores": null,
       "prices": null,
       "promos": null,
-      "status": "degraded",
-      "note": "prices: ParseError: not valid XML: not well-formed (invalid token): line 1, column 8 | promos: ParseError: not valid XML: syntax error: line 1, column 0"
+      "status": "down",
+      "note": "stores: PortalError: cerberus: login rejected for user 'yuda_ho' | prices: PortalError: cerberus: login rejected for user 'yuda_ho' | promos: PortalError: cerberus: login rejected for user 'yuda_ho'"
+    },
+    {
+      "slug": "yellow",
+      "stores": null,
+      "prices": null,
+      "promos": null,
+      "status": "down",
+      "note": "stores: PortalError: cerberus: login rejected for user 'Paz_bo' | prices: PortalError: cerberus: login rejected for user 'Paz_bo' | promos: PortalError: cerberus: login rejected for user 'Paz_bo'"
     },
     {
       "slug": "good-pharm",
       "stores": 85,
-      "prices": 3267,
-      "promos": 330,
+      "prices": 3221,
+      "promos": 332,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4967,
-      "promos": 696,
+      "prices": 4926,
+      "promos": 702,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2385,
-      "promos": 251,
+      "prices": 2408,
+      "promos": 247,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 3361,
-      "promos": 430,
+      "prices": 3171,
+      "promos": 417,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5700,
-      "promos": 257,
+      "prices": 5677,
+      "promos": 254,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 3982,
-      "promos": 557,
+      "prices": 3885,
+      "promos": 534,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 1940,
+      "prices": 1732,
       "promos": 0,
       "status": "ok"
     },
@@ -200,38 +199,38 @@
     {
       "slug": "zol-vebegadol",
       "stores": 35,
-      "prices": 4328,
-      "promos": 471,
+      "prices": 4306,
+      "promos": 472,
       "status": "ok"
     },
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 2983,
-      "promos": 305,
+      "prices": 4060,
+      "promos": 0,
       "status": "ok"
     },
     {
       "slug": "victory",
       "stores": 70,
-      "prices": 8809,
-      "promos": 4116,
+      "prices": 9158,
+      "promos": 3865,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "mahsanei-hashuk",
       "stores": 70,
-      "prices": 12366,
-      "promos": 5862,
+      "prices": 12363,
+      "promos": 5918,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "het-cohen",
       "stores": 5,
-      "prices": 7255,
-      "promos": 2366,
+      "prices": 8929,
+      "promos": 3110,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
