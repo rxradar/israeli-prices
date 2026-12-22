@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-21T16:41:41+00:00",
+  "checked_at": "2026-12-22T14:50:02+00:00",
   "covered": 31,
   "total": 32,
-  "reachable": 22,
+  "reachable": 19,
   "chains": [
     {
       "slug": "shufersal",
       "stores": 417,
-      "prices": 6465,
+      "prices": 6478,
       "promos": 15,
       "status": "ok"
     },
@@ -22,15 +22,15 @@
     {
       "slug": "wolt",
       "stores": 37,
-      "prices": 0,
+      "prices": 6139,
       "promos": 529,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 10979,
-      "promos": 1895,
+      "prices": 10974,
+      "promos": 1911,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
@@ -46,7 +46,7 @@
       "slug": "rami-levy",
       "stores": null,
       "prices": 5305,
-      "promos": 950,
+      "promos": 974,
       "status": "degraded",
       "note": "stores: FileNotFound: rami-levy: no Stores file"
     },
@@ -60,30 +60,30 @@
     {
       "slug": "yochananof",
       "stores": 52,
-      "prices": 11750,
-      "promos": 1487,
+      "prices": 11770,
+      "promos": 1541,
       "status": "ok"
     },
     {
       "slug": "osher-ad",
       "stores": null,
-      "prices": 5824,
-      "promos": 812,
+      "prices": 5818,
+      "promos": 822,
       "status": "degraded",
       "note": "stores: FileNotFound: osher-ad: no Stores file"
     },
     {
       "slug": "dor-alon",
-      "stores": 157,
-      "prices": 3794,
-      "promos": 688,
+      "stores": 158,
+      "prices": 1792,
+      "promos": 331,
       "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 4307,
-      "promos": 1891,
+      "prices": 12820,
+      "promos": 1906,
       "status": "ok"
     },
     {
@@ -113,15 +113,15 @@
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 13754,
-      "promos": 1068,
+      "prices": 4702,
+      "promos": 1067,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": 17355,
-      "promos": 2063,
+      "prices": 16310,
+      "promos": 2052,
       "status": "ok"
     },
     {
@@ -143,49 +143,49 @@
     {
       "slug": "good-pharm",
       "stores": 85,
-      "prices": 3221,
-      "promos": 332,
+      "prices": 3238,
+      "promos": 337,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4926,
-      "promos": 702,
+      "prices": 4920,
+      "promos": 709,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2408,
-      "promos": 247,
+      "prices": 2430,
+      "promos": 251,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 3171,
-      "promos": 417,
+      "prices": 3124,
+      "promos": 425,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5677,
-      "promos": 254,
+      "prices": 5665,
+      "promos": 261,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 3885,
-      "promos": 534,
+      "prices": 3789,
+      "promos": 558,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 1732,
+      "prices": 1676,
       "promos": 0,
       "status": "ok"
     },
@@ -199,40 +199,40 @@
     {
       "slug": "zol-vebegadol",
       "stores": 35,
-      "prices": 4306,
-      "promos": 472,
+      "prices": 4305,
+      "promos": 491,
       "status": "ok"
     },
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 4060,
+      "prices": 4054,
       "promos": 0,
       "status": "ok"
     },
     {
       "slug": "victory",
-      "stores": 70,
-      "prices": 9158,
-      "promos": 3865,
-      "status": "geo-blocked",
-      "note": "reachable from Israeli IPs only (verified via proxy)"
+      "stores": null,
+      "prices": null,
+      "promos": null,
+      "status": "down",
+      "note": "stores: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) | prices: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 att"
     },
     {
       "slug": "mahsanei-hashuk",
-      "stores": 70,
-      "prices": 12363,
-      "promos": 5918,
-      "status": "geo-blocked",
-      "note": "reachable from Israeli IPs only (verified via proxy)"
+      "stores": null,
+      "prices": null,
+      "promos": null,
+      "status": "down",
+      "note": "stores: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) | prices: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 att"
     },
     {
       "slug": "het-cohen",
-      "stores": 5,
-      "prices": 8929,
-      "promos": 3110,
-      "status": "geo-blocked",
-      "note": "reachable from Israeli IPs only (verified via proxy)"
+      "stores": null,
+      "prices": null,
+      "promos": null,
+      "status": "down",
+      "note": "stores: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) | prices: PortalError: GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 att"
     },
     {
       "slug": "nativ-hahesed",
