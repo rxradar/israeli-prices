@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-28T17:32:32+00:00",
+  "checked_at": "2026-12-29T15:39:10+00:00",
   "covered": 31,
   "total": 32,
-  "reachable": 23,
+  "reachable": 25,
   "chains": [
     {
       "slug": "shufersal",
       "stores": 419,
-      "prices": 914,
-      "promos": 13,
+      "prices": 5131,
+      "promos": 18,
       "status": "ok"
     },
     {
@@ -17,73 +17,72 @@
       "prices": null,
       "promos": null,
       "status": "down",
-      "note": "stores: PortalError: GET https://prices.super-pharm.co.il -> HTTP 247: not a file listing (522 bytes) | prices: PortalError: GET https://prices.super-pharm.co.il -> HTTP 247: not a file listing (522 bytes) | promos: PortalError: GET https://prices.super-pharm.co.il -> HTTP 247: not a file listing (5"
+      "note": "stores: PortalError: GET https://prices.super-pharm.co.il -> HTTP 474 | prices: PortalError: GET https://prices.super-pharm.co.il -> HTTP 474 | promos: PortalError: GET https://prices.super-pharm.co.il -> HTTP 474"
     },
     {
       "slug": "wolt",
       "stores": 37,
       "prices": 0,
-      "promos": 525,
+      "promos": 722,
       "status": "ok"
     },
     {
       "slug": "carrefour",
       "stores": 147,
-      "prices": 10970,
-      "promos": 1795,
+      "prices": 10960,
+      "promos": 1806,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "hatzi-hinam",
-      "stores": null,
-      "prices": null,
-      "promos": null,
-      "status": "down",
-      "note": "stores: PortalError: GET https://shop.hazi-hinam.co.il/Prices -> HTTP 403 | prices: PortalError: GET https://shop.hazi-hinam.co.il/Prices -> HTTP 403 | promos: PortalError: GET https://shop.hazi-hinam.co.il/Prices -> HTTP 403"
+      "stores": 13,
+      "prices": 603,
+      "promos": 969,
+      "status": "geo-blocked",
+      "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "rami-levy",
-      "stores": null,
-      "prices": 5285,
-      "promos": 964,
-      "status": "degraded",
-      "note": "stores: FileNotFound: rami-levy: no Stores file"
+      "stores": 99,
+      "prices": 5286,
+      "promos": 985,
+      "status": "ok"
     },
     {
       "slug": "tiv-taam",
       "stores": 55,
-      "prices": 80,
-      "promos": 31,
+      "prices": 98,
+      "promos": 32,
       "status": "ok"
     },
     {
       "slug": "yochananof",
       "stores": 52,
-      "prices": 11703,
-      "promos": 3116,
+      "prices": 11717,
+      "promos": 1588,
       "status": "ok"
     },
     {
       "slug": "osher-ad",
       "stores": null,
-      "prices": 5807,
-      "promos": 834,
+      "prices": 5803,
+      "promos": 825,
       "status": "degraded",
       "note": "stores: ParseError: not valid XML: no element found: line 1, column 0"
     },
     {
       "slug": "dor-alon",
       "stores": 158,
-      "prices": 4417,
+      "prices": 4765,
       "promos": 689,
       "status": "ok"
     },
     {
       "slug": "keshet-teamim",
       "stores": 28,
-      "prices": 14332,
-      "promos": 2902,
+      "prices": 4371,
+      "promos": 1900,
       "status": "ok"
     },
     {
@@ -97,8 +96,8 @@
     {
       "slug": "politzer",
       "stores": 8,
-      "prices": 13792,
-      "promos": 1268,
+      "prices": 13747,
+      "promos": 1269,
       "status": "ok"
     },
     {
@@ -112,15 +111,15 @@
     {
       "slug": "fresh-market",
       "stores": 73,
-      "prices": 7991,
-      "promos": 1537,
+      "prices": 8255,
+      "promos": 868,
       "status": "ok"
     },
     {
       "slug": "salach-dabach",
       "stores": 12,
-      "prices": 12200,
-      "promos": 2084,
+      "prices": 12193,
+      "promos": 2079,
       "status": "ok"
     },
     {
@@ -141,50 +140,50 @@
     },
     {
       "slug": "good-pharm",
-      "stores": 85,
-      "prices": 3274,
-      "promos": 365,
+      "stores": 86,
+      "prices": 3288,
+      "promos": 372,
       "status": "ok"
     },
     {
       "slug": "super-bareket",
       "stores": 15,
-      "prices": 4939,
-      "promos": 711,
+      "prices": 4910,
+      "promos": 709,
       "status": "ok"
     },
     {
       "slug": "king-store",
       "stores": 48,
-      "prices": 2394,
+      "prices": 2391,
       "promos": 254,
       "status": "ok"
     },
     {
       "slug": "maayan-2000",
       "stores": 38,
-      "prices": 3082,
-      "promos": 442,
+      "prices": 3123,
+      "promos": 440,
       "status": "ok"
     },
     {
       "slug": "meshnat-yosef",
       "stores": 4,
-      "prices": 5600,
+      "prices": 5582,
       "promos": 255,
       "status": "ok"
     },
     {
       "slug": "shefa-birkat-hashem",
       "stores": 22,
-      "prices": 3664,
-      "promos": 521,
+      "prices": 3718,
+      "promos": 561,
       "status": "ok"
     },
     {
       "slug": "shuk-hayir",
       "stores": 26,
-      "prices": 1698,
+      "prices": 1780,
       "promos": 0,
       "status": "ok"
     },
@@ -198,38 +197,38 @@
     {
       "slug": "zol-vebegadol",
       "stores": 35,
-      "prices": 4300,
-      "promos": 477,
+      "prices": 4290,
+      "promos": 496,
       "status": "ok"
     },
     {
       "slug": "city-market",
       "stores": 73,
-      "prices": 3085,
-      "promos": 302,
+      "prices": 4026,
+      "promos": 0,
       "status": "ok"
     },
     {
       "slug": "victory",
       "stores": 70,
-      "prices": 7011,
-      "promos": 3280,
+      "prices": 9318,
+      "promos": 3894,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "mahsanei-hashuk",
       "stores": 70,
-      "prices": 12285,
-      "promos": 5936,
+      "prices": 12279,
+      "promos": 5976,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
     {
       "slug": "het-cohen",
       "stores": 5,
-      "prices": 8901,
-      "promos": 2794,
+      "prices": 10796,
+      "promos": 3137,
       "status": "geo-blocked",
       "note": "reachable from Israeli IPs only (verified via proxy)"
     },
